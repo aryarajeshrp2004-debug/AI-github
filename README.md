@@ -1,2 +1,1 @@
-# AI-github
-lab experiment 2
+This repository is created for Git Experiment 2.
